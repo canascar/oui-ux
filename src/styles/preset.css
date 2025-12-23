@@ -11,9 +11,9 @@
   --oui-card-foreground: theme(colors.slate.950);
   --oui-popover: theme(colors.white);
   --oui-popover-foreground: theme(colors.slate.950);
-  --oui-primary: theme(colors.violet.700);
+  --oui-primary: theme(colors.cyan.700);
   --oui-primary-foreground: theme(colors.slate.50);
-  --oui-secondary: theme(colors.purple.100);
+  --oui-secondary: theme(colors.cyan.100);
   --oui-secondary-foreground: theme(colors.neutral.900);
   --oui-muted: theme(colors.slate.100);
   --oui-muted-foreground: theme(colors.slate.500);
